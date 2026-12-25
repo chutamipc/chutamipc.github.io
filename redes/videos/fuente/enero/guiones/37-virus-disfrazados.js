@@ -40,7 +40,7 @@ Eso no es una factura. Es un programa. | pausa=0.2
 Si ya le abriste la puerta a uno, escríbenos: te decimos el precio antes de tocar nada.
 //== guion
 montarV({ cola: 1.0 }); pista('jazz', { desde: 14 });
-const hb = M('b') - .03, pa = [0, hb * .42, hb * .62, hb * .81, hb]; ['payaso', 'general', 'armadura', 'rey'].forEach((k, i) => { plano('a' + i, k, pa[i], pa[i + 1], { corte: 'seco', velo: .22, zoom: [1.02, 1.12] }); if (i) S('golpe', pa[i], .7); }); titular('#peg', 'ta', 'Hoy en Cuenca|<b>todos se disfrazan</b>', 212, 0, hb, { tam: 96 });
+const hb = M('b') - .03, pa = [0, hb * .42, hb * .62, hb * .81, hb]; ['payaso', 'general', 'armadura', 'rey'].forEach((k, i) => { plano('a' + i, k, pa[i], pa[i + 1], { corte: 'seco', velo: .22, zoom: [1.02, 1.12] }); if (i) S('golpe', pa[i], .7); }); titular('#peg', 'ta', 'Hoy en Cuenca|<b>todos se disfrazan</b>', 240, 0, hb, { tam: 94 });
 const B = plano('b', 'craneo', M('b') - .03, M('c'), { corte: 'falla', zoom: [1.0, 1.35], velo: .2 }); titular(B, 'tb', 'Los virus|<u>TAMBIÉN</u>', 300, M('b'), null, { tam: 124 }); S('trueno', M('b'), 1); sacudir(M('b'), 26, .5);
 const C = esc('c', 'azul'); escena(C, M('c'), M('g')); corte(M('c'), 'latigo', C); fondoRayos(C, M('c'), M('g'), 510, 800, .1);
 $(C).insertAdjacentHTML('beforeend', `<div class="pag" id="pg"><div class="pag__b"><i></i><i></i><i></i>&nbsp; programas-gratis</div>
