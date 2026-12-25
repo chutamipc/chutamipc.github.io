@@ -59,7 +59,7 @@
 .legal{position:absolute;left:0;right:60px;text-align:center;z-index:20;font:600 38px/1.2 "Poppins",sans-serif;color:#fff}
 .pie-t{font:700 44px/1.2 "Poppins",sans-serif;color:#fff;margin-bottom:16px;text-shadow:0 3px 12px rgba(8,14,30,.9)}
 .pc{position:absolute;left:96px;right:156px;z-index:16;background:#fff;border:9px solid #0E1A33;border-radius:50px;padding:34px 36px 30px;text-align:center;color:#0E1A33;box-shadow:0 22px 0 rgba(14,26,51,.35)}
-.pc__n{font:800 78px/1 "Baloo 2",sans-serif}.pc__v{font:800 250px/.98 "Baloo 2",sans-serif;color:#FF8A00;-webkit-text-stroke:16px #0E1A33;paint-order:stroke fill;padding-top:22px;height:246px;margin-bottom:12px}.pc__t{font:600 38px/1.32 "Poppins",sans-serif;color:#2B3A5C}.pc__l{margin-top:18px;padding:12px 10px;border-radius:16px;background:#E6EEFF;font:600 34px/1.2 "Poppins",sans-serif;color:#0E1A33}
+.pc__n{font:800 78px/1 "Baloo 2",sans-serif}.pc__v{font:800 250px/.98 "Baloo 2",sans-serif;color:#FF8A00;-webkit-text-stroke:16px #0E1A33;paint-order:stroke fill;padding-top:22px;height:246px;margin-bottom:12px}.pc__t{font:600 38px/1.32 "Poppins",sans-serif;color:#2B3A5C}.pc__l{margin-top:16px;padding:12px 6px;border-radius:16px;background:#E6EEFF;font:600 32px/1.28 "Poppins",sans-serif;color:#0E1A33}
 .cinta-doc{width:1010px!important}.cinta-doc b{font-size:74px!important;white-space:nowrap}
 .pw p{font-size:66px!important}.pw .pw__pc{font-size:84px!important}.pw .pw__ch{font-size:54px!important}.pw .pw__cod{font-size:50px!important}
 .pw .giro{transform:scale(1.35);margin-bottom:110px}
