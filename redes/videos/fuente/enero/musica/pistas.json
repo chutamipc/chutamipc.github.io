@@ -1,0 +1,178 @@
+{
+ "gypsy": {
+  "titulo": "Gypsy Love",
+  "archivo": "musica/gypsy.wav",
+  "desde": 0,
+  "gan": 0,
+  "fuente": "Coverr",
+  "base": "coverr-15-gypsy-love-4k1Zsa"
+ },
+ "reggae": {
+  "titulo": "Reggae in the City",
+  "archivo": "musica/reggae.wav",
+  "desde": 0,
+  "gan": 0,
+  "fuente": "Coverr",
+  "base": "06-reggae-in-the-city-DnEjB2"
+ },
+ "fiesta": {
+  "titulo": "Get Up on It Like This",
+  "archivo": "musica/fiesta.wav",
+  "desde": 10,
+  "gan": 0,
+  "fuente": "Coverr",
+  "base": "coverr-get-up-on-it-like-this-1234"
+ },
+ "funk": {
+  "titulo": "Savoir Faire",
+  "archivo": "musica/funk.wav",
+  "desde": 0,
+  "gan": 0,
+  "fuente": "Coverr",
+  "base": "coverr-04-savoir-faire-J0zIda"
+ },
+ "jazz": {
+  "titulo": "Uptown Jazz",
+  "archivo": "musica/jazz.wav",
+  "desde": 15,
+  "gan": 0,
+  "fuente": "Coverr",
+  "base": "coverr-uptown-jazz-b8wXOy"
+ },
+ "latina": {
+  "titulo": "Neighborhood Party",
+  "archivo": "musica/latina.wav",
+  "desde": 15,
+  "gan": 0,
+  "fuente": "Coverr",
+  "base": "coverr-neighborhood-party-8590"
+ },
+ "playa": {
+  "titulo": "Martini on the Beach",
+  "archivo": "musica/playa.wav",
+  "desde": 0,
+  "gan": 0,
+  "fuente": "Coverr",
+  "base": "coverr-09-martini-on-the-beach-sbPPQm"
+ },
+ "tension": {
+  "titulo": "Tension Scene",
+  "archivo": "musica/tension.wav",
+  "desde": 15,
+  "gan": 0,
+  "fuente": "Coverr",
+  "base": "14-tension-scene-Q9JhvP"
+ },
+ "guerra": {
+  "titulo": "War of the Future",
+  "archivo": "musica/guerra.wav",
+  "desde": 10,
+  "gan": 0,
+  "fuente": "Coverr",
+  "base": "coverr-14-war-of-the-future-v7nXa9"
+ },
+ "carretera": {
+  "titulo": "Highway Patrol",
+  "archivo": "musica/carretera.wav",
+  "desde": 10,
+  "gan": 0,
+  "fuente": "Coverr",
+  "base": "26-highway-patrol-Dlu38s"
+ },
+ "trap": {
+  "titulo": "The Last Kiss",
+  "archivo": "musica/trap.wav",
+  "desde": 0,
+  "gan": 0,
+  "fuente": "Coverr",
+  "base": "coverr-07-the-last-kiss-AyFahi"
+ },
+ "trap2": {
+  "titulo": "Moder Mystery Tales",
+  "archivo": "musica/trap2.wav",
+  "desde": 15,
+  "gan": 0,
+  "fuente": "Coverr",
+  "base": "21-moder-mystery-tales-0Zn88R"
+ },
+ "noche": {
+  "titulo": "midnight danger",
+  "archivo": "musica/noche.wav",
+  "desde": 10,
+  "gan": 0,
+  "fuente": "Coverr",
+  "base": "coverr-midnight-danger-i1ZDp1"
+ },
+ "neon": {
+  "titulo": "neo miami by night",
+  "archivo": "musica/neon.wav",
+  "desde": 30,
+  "gan": 0,
+  "fuente": "Coverr",
+  "base": "coverr-neo-miami-by-night-b2N9MJ"
+ },
+ "triste": {
+  "titulo": "Latin Sorrow",
+  "archivo": "musica/triste.wav",
+  "desde": 0,
+  "gan": 0,
+  "fuente": "Coverr",
+  "base": "07-latin-sorrow-wwOPKs"
+ },
+ "lofi": {
+  "titulo": "Countdown To Ecstacy",
+  "archivo": "musica/lofi.wav",
+  "desde": 0,
+  "gan": 0,
+  "fuente": "Coverr",
+  "base": "coverr-10-countdown-to-ecstacy-FwqL1N"
+ },
+ "epica": {
+  "titulo": "The Battle of Sports",
+  "archivo": "musica/epica.wav",
+  "desde": 0,
+  "gan": 0,
+  "fuente": "Coverr",
+  "base": "18-the-battle-of-sports-WNtPY2"
+ },
+ "persecucion": {
+  "titulo": "Running to Survive",
+  "archivo": "musica/persecucion.wav",
+  "desde": 5,
+  "gan": 0,
+  "fuente": "Coverr",
+  "base": "coverr-running-to-survive-bWQneF"
+ },
+ "suspenso": {
+  "titulo": "Intensive Care",
+  "archivo": "musica/suspenso.wav",
+  "desde": 0,
+  "gan": 0,
+  "fuente": "Coverr",
+  "base": "coverr-08-intensive-care-XTxHvq"
+ },
+ "alegre": {
+  "titulo": "Sunny Skies",
+  "archivo": "musica/alegre.wav",
+  "desde": 10,
+  "gan": 0,
+  "fuente": "Coverr",
+  "base": "coverr-sunny-skies-1239"
+ },
+ "selva": {
+  "titulo": "Jungle Expedition",
+  "archivo": "musica/selva.wav",
+  "desde": 20,
+  "gan": 0,
+  "fuente": "Coverr",
+  "base": "03-jungle-expedition-IJWG38"
+ },
+ "espacio": {
+  "titulo": "deep space",
+  "archivo": "musica/espacio.wav",
+  "desde": 28,
+  "gan": 0,
+  "fuente": "Coverr",
+  "base": "coverr-deep-space-lqfqIj"
+ }
+}

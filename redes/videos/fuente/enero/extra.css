@@ -1,0 +1,105 @@
+/* Piezas de escena que usa motor2.js */
+.globo{position:absolute;z-index:25;padding:26px 34px 16px;border-radius:44px;background:#fff;color:var(--mar);border:7px solid var(--mar);font:800 62px/1.06 "Baloo 2",sans-serif;text-align:center;box-shadow:0 12px 0 rgba(14,26,51,.25)}
+.globo::after{content:"";position:absolute;left:var(--cola,90px);bottom:-33px;width:54px;height:54px;background:#fff;border-right:7px solid var(--mar);border-bottom:7px solid var(--mar);border-bottom-right-radius:12px;transform:rotate(45deg) skew(10deg,10deg)}
+.globo.arriba::after{bottom:auto;top:-33px;border:0;border-left:7px solid var(--mar);border-top:7px solid var(--mar);border-top-left-radius:12px}
+.globo.n{background:var(--nar)}.globo.n::after{background:var(--nar)}
+.globo.grito{border-radius:26px;background:var(--am)}.globo.grito::after{background:var(--am)}
+.onda{position:absolute;z-index:59;width:200px;height:200px;border-radius:50%;border:16px solid #fff}
+.precio{position:absolute;left:100px;right:160px;z-index:15;padding:38px 30px 34px;border-radius:56px;background:#fff;border:9px solid var(--mar);box-shadow:0 24px 0 rgba(14,26,51,.35);text-align:center;color:var(--mar)}
+.precio__nom{font:800 84px/1 "Baloo 2",sans-serif}
+.precio__val{font:800 330px/.98 "Baloo 2",sans-serif;color:var(--nar);-webkit-text-stroke:12px var(--mar);paint-order:stroke fill;letter-spacing:-.02em}
+.precio__nota{font:600 40px/1.25 "Poppins",sans-serif;color:#46536E}
+.precio__nota s{color:#8792A8}
+.lista{position:absolute;z-index:16;display:flex;flex-direction:column;gap:20px}
+.etq{position:absolute;z-index:13;padding:16px 28px 10px;border-radius:18px;background:#fff;border:6px solid var(--mar);color:var(--mar);font:800 44px/1 "Baloo 2",sans-serif;white-space:nowrap;box-shadow:0 8px 0 rgba(14,26,51,.28)}
+.etq.r{background:var(--rojo);color:#fff}.etq.am{background:var(--am)}.etq.v{background:var(--verde);color:#fff}.etq.n{background:var(--nar)}.etq.g{background:#C9CED8}
+.signo{position:absolute;z-index:26;font:800 120px/1 "Baloo 2",sans-serif;-webkit-text-stroke:10px var(--mar);paint-order:stroke fill}
+.haz{position:absolute;z-index:18;height:16px;border-radius:8px;background:#7CFFB2;box-shadow:0 0 0 6px rgba(124,255,178,.35),0 0 60px 26px rgba(124,255,178,.55)}
+.num{left:0;right:60px;line-height:.9}
+.nota{position:absolute;z-index:22;left:60px;right:120px;text-align:center;font:500 30px/1.2 "Poppins",sans-serif;opacity:.85}
+.franja{position:absolute;left:-60px;right:-60px;z-index:19;padding:26px 0 18px;background:var(--mar);color:#fff;text-align:center;font:800 92px/1 "Baloo 2",sans-serif;box-shadow:0 0 0 8px #fff}
+.franja.n{background:var(--nar);color:var(--mar);box-shadow:0 0 0 8px var(--mar)}
+.franja.r{background:var(--rojo)}
+.cinta{position:absolute;left:0;right:0;z-index:5;height:150px;background:repeating-linear-gradient(90deg,#2B3550 0 60px,#3A4666 60px 120px);border-top:10px solid var(--mar);border-bottom:10px solid var(--mar)}
+.tapete{position:absolute;inset:0;z-index:40;background:#0E1A33}
+.luz{position:absolute;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.5) 0,rgba(255,255,255,0) 68%);z-index:2}
+.chip{font-size:50px;padding:20px 38px 18px}
+.globo{font-size:74px}
+.etq.gr{font-size:58px;padding:20px 34px 12px;border-width:7px}
+.sub b{font-weight:700}
+.sub.caja{left:110px;right:170px;padding:22px 26px 18px;border-radius:26px;background:var(--mar);color:#fff}
+.pct{font:800 60px/1 "Baloo 2",sans-serif;margin-top:14px}
+.tags{position:absolute;left:0;right:60px;display:flex;flex-direction:column;align-items:center;gap:24px;z-index:16}
+.tags .fila{display:flex;gap:22px;justify-content:center}
+.tags .etq{position:relative}
+.precio__val small{display:block;font:800 70px/1 "Baloo 2",sans-serif;color:var(--mar);-webkit-text-stroke:0;margin-bottom:-18px;letter-spacing:0}
+.item .ok.r{background:var(--rojo)}
+.lista.compacta{gap:14px}
+.lista.compacta .item{padding:10px 22px;font-size:42px;border-radius:22px;border-width:5px;box-shadow:0 8px 0 rgba(14,26,51,.25)}
+.lista.compacta .item .ok{width:60px;height:60px}.lista.compacta .item .ok svg{width:38px;height:38px}
+.reloj{position:absolute;left:0;right:60px;text-align:center;font:800 250px/1 "Baloo 2",sans-serif;color:var(--am);-webkit-text-stroke:14px var(--mar);paint-order:stroke fill;z-index:20;letter-spacing:.02em}
+.tarjeta{position:absolute;z-index:17;padding:34px 40px 26px;border-radius:44px;background:#fff;color:var(--mar);border:8px solid var(--mar);box-shadow:0 16px 0 rgba(14,26,51,.3);font:800 84px/1.08 "Baloo 2",sans-serif;text-align:center}
+.e.noche .suelo{background:rgba(255,255,255,.05);border-top-color:rgba(255,255,255,.12)}
+.e.alarma .suelo{background:rgba(0,0,0,.25);border-top-color:rgba(255,255,255,.2)}
+.vent.r .vent__barra{background:var(--rojo);color:#fff}
+.vent__cuerpo{font:600 44px/1.2 "Poppins",sans-serif}
+.anuncio{font-size:66px}
+.mosca{position:absolute;width:24px;height:24px;border-radius:50%;background:#0E1A33;z-index:15;box-shadow:-11px -9px 0 -4px rgba(255,255,255,.85),11px -9px 0 -4px rgba(255,255,255,.85)}
+.tx{text-wrap:balance}
+.item{font-size:52px}
+.lista.compacta .item{padding:10px 22px;font-size:50px}
+.lista.compacta .item .ok{width:64px;height:64px}
+.lista.compacta{gap:12px}
+.teclas{position:absolute;left:0;right:60px;display:flex;justify-content:center;align-items:center;gap:18px;z-index:16}
+.tecla{display:inline-flex;align-items:center;justify-content:center;gap:14px;min-width:170px;height:170px;padding:8px 26px 0;border-radius:32px;background:#fff;border:8px solid var(--mar);box-shadow:0 22px 0 var(--mar);font:800 72px/1 "Baloo 2",sans-serif;color:var(--mar)}
+.teclas .mas{font:800 90px/1 "Baloo 2",sans-serif;color:#fff;-webkit-text-stroke:10px var(--mar);paint-order:stroke fill}
+.win{display:inline-grid;grid-template-columns:22px 22px;gap:5px;margin-top:-8px}
+.win b{width:22px;height:22px;background:var(--azul);border-radius:3px}
+.gota-ll{position:absolute;width:7px;border-radius:4px;background:rgba(190,225,255,.8);z-index:7}
+.burbuja{position:absolute;border-radius:50%;background:rgba(255,255,255,.35);border:5px solid rgba(255,255,255,.9)}
+.pest{position:absolute;z-index:14;display:flex;align-items:center;gap:12px;padding:16px 22px 12px;border-radius:22px 22px 0 0;background:#fff;border:6px solid var(--mar);border-bottom-width:0;font:600 38px/1 "Poppins",sans-serif;color:var(--mar);white-space:nowrap}
+.pest i{width:30px;height:30px;border-radius:8px;background:var(--azul)}
+.pest b{font-weight:700;color:#8792A8;margin-left:6px}
+.pest.n i{background:var(--nar)}.pest.r i{background:var(--rojo)}.pest.v i{background:var(--verde)}
+.pp{margin:10px 0;padding:16px 22px;border-radius:18px;background:#EEF3FF;border:4px solid #C3D2F5;font:600 44px/1.1 "Poppins",sans-serif}
+.pp.r{background:#FFE1E1;border-color:#FF4D4D;color:#B3122A}
+.boton{display:inline-block;margin-top:12px;padding:16px 30px 12px;border-radius:18px;background:var(--azul);color:#fff;font:800 46px/1 "Baloo 2",sans-serif;border:5px solid var(--mar)}
+.tambor{position:absolute;left:130px;top:640px;width:760px;height:760px;border-radius:50%;background:rgba(255,255,255,.2);border:22px solid #fff;box-shadow:0 0 0 12px var(--mar),inset 0 0 0 10px rgba(14,26,51,.22);z-index:8}
+.epi{position:absolute;left:0;right:0;top:27%;text-align:center;font:800 54px/1.1 "Baloo 2",sans-serif;color:#0E1A33}
+.epi b{display:block;font-size:96px}
+.epi small{display:block;font:600 32px/1 "Poppins",sans-serif;margin-top:10px;opacity:.7}
+.insignia{position:absolute;left:415px;top:290px;width:190px;height:190px;padding-top:12px;border-radius:50%;background:var(--nar);border:9px solid var(--mar);color:var(--mar);font:800 140px/160px "Baloo 2",sans-serif;text-align:center;z-index:20;box-shadow:0 12px 0 rgba(14,26,51,.3)}
+.e.naranja .insignia{background:#fff}
+.sel{position:absolute;z-index:18;border:9px dashed #fff;background:rgba(255,255,255,.18);box-shadow:0 0 0 4px var(--mar)}
+.teclas.k2{gap:26px}
+.teclas.k2 .tecla{min-width:250px;height:250px;font-size:112px;border-radius:46px;border-width:10px;box-shadow:0 28px 0 var(--mar);padding:10px 40px 0}
+.teclas.k2 .win{grid-template-columns:34px 34px;gap:8px}.teclas.k2 .win b{width:34px;height:34px}
+.teclas.k2 .mas{font-size:120px}
+.teclas.k3 .tecla{min-width:190px;height:200px;font-size:84px;border-radius:38px;border-width:9px;box-shadow:0 24px 0 var(--mar);padding:8px 26px 0}
+.teclas.k3 .win{grid-template-columns:26px 26px;gap:6px}.teclas.k3 .win b{width:26px;height:26px}
+#subs{position:absolute;left:50px;right:110px;height:0;z-index:85}
+.subt{position:absolute;left:0;right:0;top:0;text-align:center;font:800 80px/1.08 "Baloo 2",sans-serif;color:#fff;-webkit-text-stroke:17px #0E1A33;paint-order:stroke fill;text-wrap:balance}
+.sw{display:inline-block}
+.estrella{position:absolute;border-radius:50%;background:#fff;z-index:1}
+.vineta{position:absolute;inset:0;z-index:50;pointer-events:none}
+.vent.osc{background:#111A2E;color:#fff;border-color:#33456E;box-shadow:0 0 0 2px rgba(111,178,255,.25),0 24px 60px rgba(0,0,0,.55)}
+.vent.osc .vent__barra{background:#1B2845;color:#C9D6F2;border-bottom-color:#33456E}
+.vent.osc .barra{background:#0B1326;border-color:#33456E}
+.vent.osc .pct{color:#fff}
+.e.madrugada{background:linear-gradient(#04070F 0%,#0A1226 55%,#141F3D 100%)}
+.e.amanecer{background:linear-gradient(#FF9A4D 0%,#FFC46B 38%,#FFE7B0 70%,#F4F7FF 100%)}
+.e.madrugada .suelo{background:#0A1020;border-top-color:#22304F}
+.e.amanecer .suelo{background:rgba(14,26,51,.14);border-top-color:rgba(14,26,51,.2)}
+.e.amanecer{color:var(--mar)}
+.led{position:absolute;left:0;right:60px;text-align:center;font:800 210px/1 "Baloo 2",sans-serif;color:#FFB347;letter-spacing:.04em;z-index:20;text-shadow:0 0 34px rgba(255,150,40,.75),0 0 90px rgba(255,120,20,.45)}
+.app{position:absolute;z-index:14;width:120px;height:120px;border-radius:30px;border:7px solid var(--mar);box-shadow:0 10px 0 rgba(0,0,0,.35)}
+.caja-com{position:absolute;z-index:16;left:110px;right:170px;padding:26px 30px;border-radius:40px;background:#fff;border:8px solid var(--mar);box-shadow:0 16px 0 rgba(14,26,51,.35);font:800 96px/1 "Baloo 2",sans-serif;color:var(--mar);text-align:left}
+.caja-com small{display:block;font:600 34px/1 "Poppins",sans-serif;color:#8792A8;margin-bottom:14px}
+.caja-com i{display:inline-block;width:8px;height:86px;margin-left:8px;background:var(--azul);vertical-align:-10px}
+.subt{font-size:84px;-webkit-text-stroke:13px #0E1A33}
+.sw{margin:0 .1em}
+.vent.osc{background:#16223F;border-color:#5B78BD}
+.vent.osc .vent__barra{background:#22335C;color:#fff;font-size:40px}
+.caja-com{font-size:124px;padding:30px 36px 34px}
+.caja-com small{font-size:38px}
+.caja-com i{height:110px;vertical-align:-14px}
